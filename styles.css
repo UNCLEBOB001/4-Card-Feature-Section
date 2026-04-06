@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+header {
+  margin-top: 5rem;
+  margin-bottom: 6rem;
+}
+
+header > h1 {
+  font-size: 2.5rem;
+  color: hsl(212, 6%, 44%);
+  font-weight: 300;
+}
+
+header > h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+
+header > h3 {
+  font-size: 1rem;
+  color: hsl(234, 12%, 34%);
+  font-weight: 400;
+  max-width: 45%;
+  margin: auto;
+}
+
+.cards {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 6rem;
+}
+
+.accent {
+  width: auto;
+  height: 5px;
+  margin: -2rem -1.5rem 1.5rem -1.5rem;
+  border-radius: 1rem 1rem 0 0;
+}
+
+.team-builder .accent {
+  background: hsl(0, 78%, 62%);
+}
+
+.supervisor .accent {
+  background: hsl(180, 62%, 52%);
+}
+
+.calculator .accent {
+  background: hsl(212, 86%, 64%);
+}
+
+.karma .accent {
+  background: hsl(34, 97%, 64%);
+}
+
+.card {
+  max-width: 350px;
+  height: auto;
+  background: hsl(0, 0%, 100%);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+  margin: auto;
+  border-radius: 10px;
+  padding: 2rem 1.5rem 1.5rem 1.5rem;
+  position: relative;
+  padding-bottom: 8rem;
+}
+
+.card-text {
+  text-align: left;
+  max-width: 75%;
+}
+
+img {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 3rem;
+}
+
+.middle-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  header {
+    margin-top: 2rem;
+    margin-bottom: 3.75rem;
+  }
+
+  header > h1 {
+    font-size: 1.75rem;
+    color: hsl(212, 6%, 44%);
+    font-weight: 300;
+    max-width: 100%;
+  }
+
+  header > h2 {
+    font-size: 1.75rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+  }
+
+  header > h3 {
+    font-size: 1rem;
+    color: hsl(234, 12%, 34%);
+    font-weight: 400;
+    margin: auto;
+    max-width: 85%;
+  }
+
+  .middle-section {
+    width: 75%;
+  }
+
+  .middle-section .card {
+    max-width: 100%;
+  }
+
+  .cards > .card {
+    width: 75%;
+    max-width: 100%;
+  }
+
+  .cards {
+    flex-direction: column;
+    margin: 0 0 4rem 0;
+    gap: 2rem;
+  }
+
+  .card {
+    padding-bottom: 6rem;
+    position: relative;
+  }
+
+  p {
+    max-width: 95%;
+    font-size: 0.6rem;
+  }
+
+  img {
+    position: absolute;
+    right: 1.5rem;
+    bottom: 1rem;
+    width: 20%;
+  }
+}
